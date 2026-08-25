@@ -83,3 +83,8 @@ El valor principal de WMS es ofrecer monitoreo local de bajo costo para recipien
 WMS ofrece un beneficio práctico al proporcionar información frecuente sobre el nivel de agua y las variables ambientales, lo que permite identificar condiciones de posible escasez y tomar acciones preventivas antes de que la situación se agrave. Por su bajo costo y funcionamiento local, la solución puede ser útil en comunidades, pueblos y zonas urbanas donde no siempre existe infraestructura de comunicaciones. Además, el uso de materiales reutilizables en la maqueta reduce el aprovechamiento de nuevos recursos y fortalece el enfoque ambiental del proyecto.
 
 La propuesta también puede ser relevante para entidades gubernamentales y organizaciones comunitarias interesadas en el monitoreo y cuidado del agua. En contextos de comunidades indígenas, WMS se plantea como una herramienta que podría integrarse de manera participativa y respetuosa con sus prácticas de cuidado de las fuentes hídricas, apoyando procesos de educación tecnológica y prevención de contaminación, sin reemplazar el conocimiento propio de cada comunidad.
+
+## 3.7 Prototipo modelado en 3D
+
+<img width="750" height="533" alt="3D_Prototype" src="https://github.com/user-attachments/assets/c25502b7-1650-48ff-8eef-14cd3dc1b19b" />
+
