@@ -15,7 +15,7 @@ La solución no depende de Bluetooth, LoRa, Wi-Fi, Internet ni de un servidor ex
 | CD-03 | Contexto ambiental | Se miden temperatura, humedad, presión atmosférica y una estimación de radiación solar. |
 | CD-04 | Alerta comprensible | La condición crítica se comunica con mensaje LCD, LED RGB y buzzer. |
 | CD-05 | Interacción simple | Un botón permite cambiar la información presentada en la LCD. |
-| CD-06 | Modularidad | Cada sensor, actuador y función de software cumple una responsabilidad específica. |
+| CD-06 | Modularidad | Cada sensor y función de software cumple una responsabilidad específica. |
 | CD-07 | Bajo costo | Se emplean un ESP32 y componentes electrónicos de disponibilidad común. |
 | CD-08 | Seguridad de montaje | Las conexiones eléctricas deben respetar los niveles de voltaje compatibles con el ESP32 y los componentes. |
 
