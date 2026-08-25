@@ -80,4 +80,6 @@ El valor del umbral se definirá cuando se documenten las dimensiones reales del
 
 El valor principal de WMS es ofrecer monitoreo local de bajo costo para recipientes o puntos pequeños de almacenamiento de agua, sin depender de infraestructura de comunicaciones.
 
-> **Pendiente por definir con el equipo:** usuario objetivo, contexto de uso específico y forma de implementación del sistema.
+WMS ofrece un beneficio práctico al proporcionar información frecuente sobre el nivel de agua y las variables ambientales, lo que permite identificar condiciones de posible escasez y tomar acciones preventivas antes de que la situación se agrave. Por su bajo costo y funcionamiento local, la solución puede ser útil en comunidades, pueblos y zonas urbanas donde no siempre existe infraestructura de comunicaciones. Además, el uso de materiales reutilizables en la maqueta reduce el aprovechamiento de nuevos recursos y fortalece el enfoque ambiental del proyecto.
+
+La propuesta también puede ser relevante para entidades gubernamentales y organizaciones comunitarias interesadas en el monitoreo y cuidado del agua. En contextos de comunidades indígenas, WMS se plantea como una herramienta que podría integrarse de manera participativa y respetuosa con sus prácticas de cuidado de las fuentes hídricas, apoyando procesos de educación tecnológica y prevención de contaminación, sin reemplazar el conocimiento propio de cada comunidad.
