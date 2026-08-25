@@ -1,6 +1,6 @@
-# 11. Referencias y anexos
+# 10. Referencias y anexos
 
-## 11.1. Referencias bibliográficas
+## 10.1. Referencias bibliográficas
 
 [1] Ministerio de Ambiente y Desarrollo Sostenible, “Gobierno confirma inicio del fenómeno de El Niño y alerta sobre su alcance,” Jun. 2026. [En línea]. Disponible: https://www.minambiente.gov.co/gobierno-confirma-inicio-del-fenomeno-de-el-nino-y-alerta-sobre-su-alcance/
 
@@ -12,10 +12,9 @@
 
 [5] IEEE Author Center Journals, “IEEE Editorial Style Manual.” [En línea]. Disponible: https://journals.ieeeauthorcenter.ieee.org/your-role-in-article-production/ieee-editorial-style-manual/
 
-> [!CAUTION]
-> **Pendiente por completar:** agregar las hojas de datos o documentación técnica realmente consultada para el ESP32, HC-SR04, DHT22, BMP180, LCD I2C y fotoresistor.
+[6] Sumador, "Módulo ESP32 - DEVKITV1 - 30 pines" [En Linea]. Disponible: https://sumador.com/collections/radiocomunicaciones/products/modulo-esp32
 
-## 11.2. Referencias de estructura
+## 10.2. Referencias de estructura
 
 Las siguientes wikis se revisaron únicamente como referencia de organización y navegación de la documentación:
 
@@ -25,20 +24,6 @@ Las siguientes wikis se revisaron únicamente como referencia de organización y
 
 [8] MarshallGomez1103, “ProyectoFinal,” GitHub Wiki. [En línea]. Disponible: https://github.com/MarshallGomez1103/ProyectoFinal/wiki
 
-## 11.3. Anexos
+## 10.3. Anexo
 
-| Anexo | Contenido |
-|---|---|
-| Anexo A | Código fuente final documentado del ESP32. |
-| Anexo B | Esquemático eléctrico y diagrama de conexiones. |
-| Anexo C | Fotografías del montaje y de la maqueta. |
-| Anexo D | Registro de pruebas y datos observados. |
-| Anexo E | Actas de reunión y evidencia de contribuciones del equipo. |
-| Anexo F | Enlace al video demostrativo. |
-| Anexo G | Registro de uso de inteligencia artificial. |
-
-> [!TIP]
-> **Código fuente:** cuando suban la versión final al repositorio, agrega aquí un enlace directo al archivo `.ino`.
-
-> [!CAUTION]
-> **Pendiente por completar:** enlazar cada anexo cuando esté disponible y verificar que el video pueda reproducirse desde Microsoft Teams sin descargarlo.
+**Código fuente:** [Codigo](https://github.com/MarshallGomez1103/IoT_Challenge1/blob/main/ESP32_Sensores/ESP32_Sensores.ino)
