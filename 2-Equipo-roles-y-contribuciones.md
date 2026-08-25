@@ -4,7 +4,7 @@
 
 | Integrante | Rol principal durante la etapa actual |
 |---|---|
-| Elioth Gómez | Diseño e integración del prototipo |
+| Elioth Gómez | Diseño, integración y montaje del prototipo |
 | David Sastre | Montaje y construcción de la solución |
 | Andrés Suárez | Selección de materiales y apoyo al diseño |
 
@@ -18,13 +18,11 @@ Participó en el planteamiento de la solución WMS y en la definición del uso d
 
 ### David Sastre
 
-> **Pendiente de confirmación por el integrante.**  
-> Describir las actividades realizadas, por ejemplo: participación en el montaje de la maqueta, alambrado, integración de componentes, pruebas y ajustes de la solución.
+Participó en la planeacion de la solucion de WMS, y la gestion de componentes que se iban a usar en el prototipo, Ademas contribuyo a mejorar el codigo teniendo en cuenta umbrales del medio ambiente, ayudo al montaje fisico y la verificacion de prevencion de accidentes de destruccion del sistema embebido (que no se queme el ESP32), luego estuvo pendiente de la implementacion.
 
 ### Andrés Suárez
 
-> **Pendiente de confirmación por el integrante.**  
-> Describir las actividades realizadas, por ejemplo: búsqueda y selección de materiales, apoyo en el alambrado, aportes a las decisiones de diseño y pruebas del prototipo.
+Participo en el planteamiento de la solucion inicial, fue el integrante clave de los materiales teniendo creatividad y buen criterio al darle vida a las cosas una segunda vez reciclando los mismos, ayudo al montaje fisico aportando sus conocimientos de Arquitectura de MicroControladores para la conexion de los dispositivos, estuvo en la sesion final en la cual se hicieron las ultimas pruebas para dar a seguir la entrega del Challenge 1.
 
 ## 2.3. Evidencia de trabajo colaborativo
 
