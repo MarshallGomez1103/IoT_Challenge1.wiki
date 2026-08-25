@@ -76,43 +76,54 @@ classDiagram
 
 ## 5.5. Procesamiento de las variables
 
-El sistema obtiene las siguientes variables:
+El sistema obtiene y procesa las siguientes variables:
 
-- **Distancia sensor-agua:** medida por el HC-SR04.
-- **Temperatura y humedad relativa:** medidas por el DHT22.
+- **Distancia sensor-agua:** medida por el HC-SR04. Esta variable permite identificar cambios en el nivel de agua.
+- **Temperatura y humedad relativa:** medidas por el DHT11.
 - **Presión atmosférica:** medida por el BMP180.
-- **Lectura de luz:** obtenida por el fotoresistor.
-- **Irradiancia estimada:** calculada a partir de la lectura analógica del fotoresistor.
+- **Luz relativa:** obtenida mediante el fotoresistor. La lectura analógica se promedia con 20 muestras y se convierte a un porcentaje entre 0 % y 100 % a partir de dos valores de calibración: condición oscura y condición clara.
+- **Índice relativo de evaporación:** calculado entre 0 % y 100 % mediante una fusión de luz relativa, temperatura, aire seco y presión atmosférica.
 
-> [!CAUTION]
-> **Pendiente por completar:** validar experimentalmente la relación entre la lectura del fotoresistor y la irradiancia. El valor mostrado en W/m² corresponde actualmente a una estimación configurada en el software, no a una calibración física certificada.
+El índice relativo de evaporación se usa como una alerta preventiva ambiental. Los valores de referencia y ponderaciones configurados corresponden al contexto definido para Chía, Cundinamarca, durante agosto.
 
 ## 5.6. Interfaz local
 
-La pantalla LCD presenta tres vistas que se alternan mediante el botón:
+La pantalla LCD presenta cuatro vistas que se alternan mediante el botón:
 
 | Pantalla | Información mostrada |
 |---|---|
-| 1 | Distancia al agua y presión atmosférica. |
-| 2 | Temperatura y humedad relativa. |
-| 3 | Irradiancia estimada y mensaje de radiación solar. |
+| 1 | Distancia sensor-agua y presión atmosférica. Si el nivel es crítico, muestra `ALARMA NIVEL`. |
+| 2 | Temperatura y humedad relativa. Si falla la lectura, indica `Error DHT11`. |
+| 3 | Luz relativa e índice relativo de evaporación. |
+| 4 | Estado general del sistema: normal, fusión ambiental alta o nivel bajo. |
 
-Cuando se detecta una condición de alerta, la LCD presenta el mensaje `!! ALERTA !!`.
+El botón se configura con `INPUT_PULLUP` y usa un bloqueo de 250 ms para evitar cambios de pantalla por rebote.
+
+La LCD se actualiza cada 200 ms, mientras las lecturas principales de distancia, presión y luz se actualizan cada 250 ms. La lectura de temperatura y humedad se realiza cada 2 segundos.
 
 ## 5.7. Lógica de alerta
 
-La alerta física utiliza un LED RGB y un buzzer. El LED alterna entre rojo y azul, mientras el buzzer genera una señal sonora intermitente.
+WMS implementa tres estados de alerta: normal, amarillo y rojo.
 
-La condición de escasez esperada para WMS es:
+| Estado | Condición | LED RGB | Buzzer | Mensaje principal |
+|---|---|---|---|---|
+| Normal | No hay nivel crítico ni índice ambiental alto. | Apagado. | Apagado. | `NORMAL` |
+| Amarillo | El índice relativo de evaporación es mayor o igual a 70 % y el nivel de agua no es crítico. | Alterna entre amarillo y naranja. | Apagado. | `FUSION:EVAP ALTA` |
+| Rojo | La distancia sensor-agua es mayor o igual a 15 cm. | Rojo fijo. | Intermitente. | `ROJO:NIVEL BAJO` |
 
-`Si distancia_sensor_agua > umbral_critico, entonces activar alerta.`
+La condición crítica de nivel se define mediante la siguiente regla:
 
-> [!CAUTION]
-> **Pendiente por completar:** ajustar la función `actualizarAlerta()` para que la alerta se active cuando la distancia aumente y supere el umbral crítico de escasez. La versión actual del código activa la alerta ante una distancia pequeña, por lo que todavía representa una condición de proximidad y no la condición final de bajo nivel de agua.
+`Si distancia_sensor_agua >= 15 cm, entonces activar alerta roja.`
+
+Para evitar cambios constantes de estado por ruido cerca del límite, se implementa una histéresis de 0.5 cm. Una vez activada la alerta roja, solo se desactiva cuando la distancia baja a 14.5 cm o menos.
+
+La alerta roja tiene prioridad sobre la alerta amarilla. Por esta razón, si se presenta simultáneamente un nivel crítico y un índice ambiental alto, el sistema activa la alerta roja de nivel bajo.
+
+> [!TIP]
+> La lógica final ya relaciona correctamente una distancia mayor con un nivel de agua menor, que es la condición esperada de posible escasez en WMS.
 
 ## 5.8. Código fuente
 
 El código fuente completo y documentado del ESP32 se incluye como anexo de esta wiki.
 
-> [!CAUTION]
-> **Pendiente por completar:** agregar el enlace al archivo fuente final y registrar la fecha o versión validada durante las pruebas.
+[Codigo Fuente](https://github.com/MarshallGomez1103/IoT_Challenge1/blob/main/ESP32_Sensores/ESP32_Sensores.ino)
