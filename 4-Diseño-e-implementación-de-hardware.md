@@ -64,21 +64,8 @@ flowchart TB
 
 El sensor HC-SR04 se instala sobre el recipiente y mide la distancia hasta la superficie del agua. Esta distancia aumenta cuando el nivel de agua disminuye.
 
-> [!CAUTION]
-> **Pendiente por completar:** agregar la altura interna del recipiente (`H_recipiente`), la distancia entre el sensor y el fondo (`D_sensor_fondo`) y las fotografías del montaje real.
+<img width="1036" height="1087" alt="Recipiente" src="https://github.com/user-attachments/assets/ea515be1-3547-45e9-82d3-0d7aff9a0b03" />
 
-La estimación del nivel de agua se expresará a partir de las dimensiones reales del montaje:
+## 4.5. Alimentación
 
-`nivel_estimado = D_sensor_fondo - distancia_sensor_agua`
-
-## 4.5. Consideraciones de seguridad eléctrica
-
-El ESP32 trabaja con lógica de 3.3 V. Por esta razón, la señal ECHO del HC-SR04 no debe conectarse directamente al GPIO 19 si el sensor se alimenta a 5 V. Se utiliza un divisor de voltaje para adaptar esa señal y proteger el microcontrolador.
-
-> [!CAUTION]
-> **Pendiente por completar:** agregar el esquemático eléctrico final y fotografías donde se observe el divisor de voltaje, la alimentación y el cableado del prototipo.
-
-## 4.6. Alimentación
-
-> [!CAUTION]
-> **Pendiente por completar:** documentar la fuente de alimentación utilizada durante las pruebas del prototipo y su forma de conexión.
+La fuente de alimentacion usada durante las pruebas del prototipo fue el puerto USB 3 del un Computador Portatil, suficiente para el ESP32.
