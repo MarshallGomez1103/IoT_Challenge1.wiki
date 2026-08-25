@@ -42,11 +42,8 @@ El prototipo se prueba sobre un recipiente con agua. El sensor ultrasónico se u
 | CP-02 | Lectura de variables | Observar los valores mostrados durante el funcionamiento. | Se visualizan distancia, presión, temperatura, humedad e irradiancia estimada. |
 | CP-03 | Cambio de pantallas | Presionar el botón de usuario. | La LCD cambia entre las tres vistas disponibles. |
 | CP-04 | Nivel sin condición crítica | Mantener el agua por encima del nivel crítico definido. | No se activa la alerta visual ni sonora. |
-| CP-05 | Condición de escasez | Disminuir el nivel de agua hasta que la distancia supere el umbral crítico. | La LCD muestra alerta, el LED alterna rojo y azul, y el buzzer emite sonido intermitente. |
+| CP-05 | Condición de escasez | Disminuir el nivel de agua hasta que la distancia supere el umbral crítico. | La LCD muestra alerta tipo 2: el LED titila rojo y el buzzer emite sonido intermitente y la tipo 1: El led alterna entre naranja y amarillo sin sonido del buzzer. |
 | CP-06 | Recuperación | Aumentar el nivel de agua por encima de la condición crítica. | La alerta se desactiva y el sistema vuelve a mostrar las variables correspondientes. |
-
-> [!CAUTION]
-> **Pendiente por completar:** ejecutar CP-04, CP-05 y CP-06 después de ajustar el umbral de escasez en el código final.
 
 ## 6.5. Criterios de validación
 
@@ -58,8 +55,3 @@ La solución se considerará validada para esta entrega si:
 - La alerta se activa únicamente cuando la distancia supera el umbral crítico definido.
 - La alerta visual, sonora y el mensaje en pantalla se presentan de forma simultánea.
 - La demostración se registra en el video requerido para la entrega.
-
-## 6.6. Evidencias de validación
-
-> [!CAUTION]
-> **Pendiente por completar:** agregar fotografías de cada prueba, tabla de datos observados, enlace al video demostrativo y fecha de realización de las pruebas.
